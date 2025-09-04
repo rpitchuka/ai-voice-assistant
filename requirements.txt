@@ -1,0 +1,16 @@
+# Transcribe audio
+openai-whisper
+
+openai
+
+langchain
+langchain-openai
+streamlit
+python-dotenv
+
+# Capture audio from mic
+pyaudio
+sounddevice
+
+# Text to speech
+gtts
